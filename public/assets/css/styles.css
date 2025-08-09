@@ -1,0 +1,60 @@
+/* Home */
+body {
+    background-color: #228B22;
+    margin: 0;
+    padding: 0;
+}
+
+/* Cabeçalho com mensagem de boas-vindas */
+.header {
+    font-size: 200%;
+    font-family: 'Lucida Sans Regular';
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Imagem centralizada com sombra */
+.image-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;    
+    margin: 20px 0;
+}
+
+.image-container img {
+    box-shadow: 5px 0px 10px 5px rgba(0, 0, 0, 0.5);
+    width: 700px;
+    height: 400px;
+}
+
+/* Texto descritivo sobre o campeonato */
+.description {
+    font-size: 125%;
+    font-family: 'Lucida Sans Regular', 'Lucida Sans';
+    color: #ffffff;
+    text-align: justify;
+    padding: 0 20px 20px;
+}
+
+/* Botão com imagem à esquerda */
+.button-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 20px 20px;
+}
+
+.button-container button {
+    border: none;
+    background: none;
+    padding: 0;
+    cursor: pointer;
+    margin-right: 200px;
+    border-radius: 50%; 
+    overflow: hidden;   
+}
+
+.button-container a {
+    text-decoration: none;
+}
